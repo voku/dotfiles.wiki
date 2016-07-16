@@ -182,6 +182,7 @@ The removed `inject` wasn't generaly useful for directives so there should be no
 [angularc]: https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit#
 [karmac]: http://karma-runner.github.io/0.8/dev/git-commit-msg.html
 [365]: http://365git.tumblr.com/post/3308646748/writing-git-commit-messages
+[erlang/otp]: https://github.com/erlang/otp/wiki/Writing-good-commit-messages
 [tpope]: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 [pull_request]: https://help.github.com/articles/using-pull-requests
 [chris.beams.io]: http://chris.beams.io/
