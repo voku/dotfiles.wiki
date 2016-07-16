@@ -7,13 +7,14 @@ You should use (git) version control for all of your projects! You can host
 our code e.g. on GitHub, Gitlab or Bitbucket. Large features get their own branch and are merged with a
 pull request.
 
-The Art of the Commit Message
------------------------------
+*Good commit messages serve at least three important purposes:*
 
-You should use a strict style for all of our commit messages. The following style helps to
-ensure that your commits stay small and are easy to browse e.g. via ```git log```.
+- To speed up the reviewing process.
+- To help us write a good release note.
+- To help the future maintainers (it could be you!), say five years into the future, to find out why a particular change was made to the code or why a specific feature was added.
 
-**The Layout**
+The Layout
+---
 
 ```
 <type>: <scope> -> <subject>
@@ -23,7 +24,8 @@ ensure that your commits stay small and are easy to browse e.g. via ```git log``
 <footer>
 ```
 
-**The Title (the first line)**
+The Title (the first line)
+---
 
 The title consists of the `<type>`, `<scope>` and the `<subject>`.
 
@@ -53,13 +55,15 @@ Example:
 [+]: functions -> update "targz()"
 ```
 
-**Body**
+The Body
+---
 
 The body of the commit message should use a style similar to the one proposed
 in this [article by tpope][tpope]. The body, just like the subject, should use
 an imperative tone.
 
-**Footer**
+Footer
+--
 
 Here you can reference issues and pull-requests that relate to your commit, like so:
 
@@ -70,7 +74,7 @@ closes #125
 You can see the [official Github doc](https://help.github.com/articles/closing-issues-via-commit-messages/) for all the keywords to close issues and pull-requests.
 
 Example Commit Messages
------------------------
+---
 
 ```
 [+]: example -> summarize changes in around 50 characters or less
