@@ -13,6 +13,20 @@ pull request.
 - To help us write a good release note.
 - To help the future maintainers (it could be you!), say five years into the future, to find out why a particular change was made to the code or why a specific feature was added.
 
+Install
+---
+
+1) add this file into your home-dir
+
+https://github.com/voku/dotfiles/blob/master/.gitmessage
+
+2) add this into your "~/.gitconfig"-file
+
+```
+[commit]
+  template = ~/.gitmessage
+```
+
 The Layout
 ---
 
@@ -179,12 +193,14 @@ scope: {
 The removed `inject` wasn't generaly useful for directives so there should be no code using it.
 ```
 
-[angularc]: https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit#
-[karmac]: http://karma-runner.github.io/0.8/dev/git-commit-msg.html
-[365]: http://365git.tumblr.com/post/3308646748/writing-git-commit-messages
-[erlang/otp]: https://github.com/erlang/otp/wiki/Writing-good-commit-messages
-[tpope]: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
-[pull_request]: https://help.github.com/articles/using-pull-requests
-[chris.beams.io]: http://chris.beams.io/
-[Sparkbox]: http://seesparkbox.com
-[Sprintly]: https://sprint.ly/
+Links
+---
+
+- https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit#
+- http://karma-runner.github.io/0.8/dev/git-commit-msg.html
+- http://365git.tumblr.com/post/3308646748/writing-git-commit-messages
+- https://github.com/erlang/otp/wiki/Writing-good-commit-messages
+- http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+- https://help.github.com/articles/using-pull-requests
+- http://chris.beams.io/posts/git-commit/
+- https://seesparkbox.com/foundry/semantic_commit_messages
